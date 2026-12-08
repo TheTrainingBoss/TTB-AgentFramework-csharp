@@ -9,7 +9,7 @@ await using CopilotClient client = new CopilotClient(new CopilotClientOptions
     Mode = CopilotClientMode.CodingAgent,
     GitHub = new ClientGitHubOptions
     {
-        UseLoggedInUser = true,
+        UseLoggedInUser = false,  //Turn to true if you want to use gh auth login in the terminal instead of using a token
         Token = "<YOUR_GITHUB_TOKEN>"
     }
 });
