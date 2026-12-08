@@ -4,9 +4,14 @@
 
 Source code and practical examples for the Training Boss course **Mastering Microsoft Agent Framework in C#**, by **Lino Tadros | The Training Boss**.
 
+## Update
+
+- All code has been updated to Agent Framework 1.29.0 as of December 8th 2026
+- The GitHub Copilot lab has been changed due to breaking changes in 1.29.0
+
 ## Dependency
 
-- The code is currently using Microsoft Agent Framework NuGet package version 1.28.0
+- The code is currently using Microsoft Agent Framework NuGet package version 1.29.0
 - All the projects have been upgraded to .NET 11 (`net11.0`) and require the **.NET 11 SDK**
 - All projects that use .NET User Secrets share a single store named `TTB-AgentFramework-csharp`
 
