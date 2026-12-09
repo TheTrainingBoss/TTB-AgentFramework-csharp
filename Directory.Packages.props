@@ -8,23 +8,21 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <!-- Forces transitive dependencies listed below (e.g. Microsoft.Agents.AI pulled in by a preview package) to the central version. -->
     <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
-
     <!-- Microsoft Agent Framework: the ONE stable version used everywhere -->
     <AgentFrameworkVersion>1.29.0</AgentFrameworkVersion>
-
     <MicrosoftExtensionsAIVersion>11.0.1</MicrosoftExtensionsAIVersion>
     <MicrosoftExtensionsVersion>11.0.0</MicrosoftExtensionsVersion>
     <OpenTelemetryVersion>1.21.0</OpenTelemetryVersion>
   </PropertyGroup>
-
   <ItemGroup Label="Microsoft Agent Framework (stable)">
     <PackageVersion Include="Microsoft.Agents.AI" Version="$(AgentFrameworkVersion)" />
     <PackageVersion Include="Microsoft.Agents.AI.Abstractions" Version="$(AgentFrameworkVersion)" />
     <PackageVersion Include="Microsoft.Agents.AI.Anthropic" Version="$(AgentFrameworkVersion)" />
+    <PackageVersion Include="Microsoft.Agents.AI.Harness" Version="1.29.0" />
     <PackageVersion Include="Microsoft.Agents.AI.OpenAI" Version="$(AgentFrameworkVersion)" />
     <PackageVersion Include="Microsoft.Agents.AI.Workflows" Version="$(AgentFrameworkVersion)" />
+    <PackageVersion Include="Microsoft.Extensions.AI.OpenAI" Version="11.1.0" />
   </ItemGroup>
-
   <!--
     Add-on packages that have NO stable release on NuGet yet, so they cannot use $(AgentFrameworkVersion).
     Their Agent Framework dependencies are still pinned to the stable version above.
@@ -37,25 +35,22 @@
     <PackageVersion Include="Microsoft.Agents.AI.Hosting.AGUI.AspNetCore" Version="1.29.0-preview.261207.1" />
     <PackageVersion Include="Microsoft.Agents.AI.Copilot" Version="1.29.0-preview.261207.1" />
   </ItemGroup>
-
   <ItemGroup Label="Microsoft.Extensions">
     <PackageVersion Include="Microsoft.Extensions.AI" Version="$(MicrosoftExtensionsAIVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Configuration" Version="$(MicrosoftExtensionsVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Configuration.UserSecrets" Version="$(MicrosoftExtensionsVersion)" />
     <PackageVersion Include="Microsoft.Extensions.Logging.Console" Version="$(MicrosoftExtensionsVersion)" />
   </ItemGroup>
-
   <ItemGroup Label="Azure">
     <PackageVersion Include="Azure.AI.Projects" Version="3.0.0" />
     <PackageVersion Include="Azure.Identity" Version="1.21.0" />
     <PackageVersion Include="Azure.Monitor.OpenTelemetry.Exporter" Version="1.10.0" />
     <PackageVersion Include="Azure.Search.Documents" Version="12.1.0" />
   </ItemGroup>
-
   <ItemGroup Label="Model providers and other">
     <PackageVersion Include="AGUI.Client" Version="1.0.1" />
     <PackageVersion Include="CommunityToolkit.VectorData.AzureAISearch" Version="1.0.1" />
-    <PackageVersion Include="Google_GenerativeAI.Microsoft" Version="4.1.0" />
+    <PackageVersion Include="Google_GenerativeAI.Microsoft" Version="4.2.0" />
     <PackageVersion Include="Microsoft.AI.Foundry.Local" Version="2.5.0" />
     <PackageVersion Include="Mistral.SDK" Version="2.3.1" />
     <PackageVersion Include="ModelContextProtocol" Version="2.4.1" />
